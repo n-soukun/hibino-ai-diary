@@ -1,0 +1,22 @@
+{
+  "name": "@hibino/discord-bot",
+  "module": "src/index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "regist": "bun run src/register.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "discord.js": "^14.24.0",
+    "dotenv": "^17.2.3",
+    "hono": "^4.10.1",
+    "sugar-djs": "^0.4.0"
+  }
+}

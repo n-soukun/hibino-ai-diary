@@ -1,0 +1,7 @@
+{
+  "name": "hibino",
+  "private": "true",
+  "workspaces": [
+    "packages/*"
+  ]
+}
